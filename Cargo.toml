@@ -1,0 +1,10 @@
+[package]
+name = "orbital-mechanics-sim"
+version = "0.1.0"
+edition = "2021"
+description = "High-precision Earth-orbit propagator (RK4 + J2/J4) with impulsive manoeuvre planning."
+license = "MIT"
+readme = "README.md"
+
+[dependencies]
+nalgebra = "0.33"
